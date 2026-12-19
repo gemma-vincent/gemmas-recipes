@@ -634,6 +634,668 @@
         { title: "Leave them alone.", text: "Don’t open the oven while they’re puffing up." }
       ],
       source: "Gemma’s Yorkshire pudding recipe."
+    },
+    {
+      slug: "red-cabbage",
+      title: "Spiced Braised Red Cabbage",
+      subtitle: "The Christmas dinner side you can make weeks ahead",
+      short: "Red cabbage braised with apple, red wine, star anise and cinnamon, with a little tang from the vinegar. Freezes brilliantly.",
+      intro: [
+        "Tender red cabbage, sweet apple, warming spices and a little tang from the vinegar. Simple, cheap, and it freezes brilliantly, so it’s one less job on Christmas Day.",
+        "Say how many are eating and everything else follows."
+      ],
+      tags: ["Christmas", "Freezes well"],
+      art: "cabbage",
+      control: { heading: "How many are eating?", help: "It’s one side among lots, so this is a side-sized portion each.", burst: ["Serves"] },
+      servesNote: "Christmas dinner",
+      scaleBy: { type: "servings", baseServings: 6, step: 1, min: 2, max: 24, label: "People eating", unit: "people" },
+      timing: {
+        prepMin: 15,
+        fixed: [{ key: "simmerTime", label: "Simmer", min: 45, display: "30–45 min" }]
+      },
+      groups: [
+        {
+          name: "Cabbage",
+          items: [
+            { id: "cabbage", scale: "servings", qty: 500, unit: "g", roundTo: 50, text: "{amt} red cabbage, finely sliced" },
+            { id: "onion", scale: "servings", qty: 1, unit: "count", text: "{amt} red onion(s), sliced" },
+            { id: "apple", scale: "servings", qty: 1, unit: "count", text: "{amt} cooking apple(s), grated" },
+            { id: "salt", scale: "servings", qty: 1, unit: "tsp", text: "{amt} salt" }
+          ]
+        },
+        {
+          name: "Braising liquid",
+          items: [
+            { id: "stock", scale: "servings", qty: 300, unit: "ml", roundTo: 10, text: "{amt} vegetable or chicken stock" },
+            { id: "wine", scale: "servings", qty: 60, unit: "ml", roundTo: 10, text: "{amt} red wine (optional, or the same again of stock)" },
+            { id: "vinegar", scale: "servings", qty: 1, unit: "tbsp", text: "{amt} cider or red wine vinegar" },
+            { id: "sugar", scale: "servings", qty: 2, unit: "tbsp", text: "{amt} brown sugar" }
+          ]
+        },
+        {
+          name: "Spices",
+          items: [
+            { id: "mustard", scale: "servings", qty: 1, unit: "tsp", text: "{amt} mustard seeds" },
+            { id: "anise", scale: "servings", qty: 1, unit: "count", text: "{amt} star anise" },
+            { id: "cinnamon", scale: "servings", qty: 1, unit: "count", text: "{amt} cinnamon stick(s), or ¼ tsp ground cinnamon for each stick" }
+          ]
+        },
+        {
+          name: "To finish",
+          items: [
+            { id: "butter", scale: "none", text: "A little butter" }
+          ]
+        }
+      ],
+      steps: [
+        { title: "Into the pan.", text: "Put everything except the butter in a large pan." },
+        { title: "Braise.", text: "Cover and simmer gently for **{simmerTime}**, stirring now and then, until the cabbage is tender but still has a little bite." },
+        { title: "Fish out the spices.", text: "Take out the star anise and cinnamon sticks. Taste and adjust the seasoning." },
+        { text: "Stir in a little butter before serving." }
+      ],
+      notes: [
+        { title: "Freezing.", text: "Cool it quickly, then freeze in tubs or bags for up to 3 months. Defrost overnight in the fridge and reheat gently in a pan with a splash of water or stock. Add the butter when you reheat it, not before freezing." },
+        { title: "Christmas.", text: "Make it in early December and freeze it. It works for everyone at Christmas: no beef, and no fish." }
+      ],
+      source: "Adapted from Jade’s Christmas prep series (@jadesbites on Instagram)."
+    },
+    {
+      slug: "sage-and-onion-stuffing",
+      title: "Sage and Onion Stuffing",
+      subtitle: "The family recipe, light and moist",
+      short: "Soft boiled onions blitzed with bread, then mixed with pork sausagemeat, sage and egg. Freezes raw, so it’s ready for Christmas Day.",
+      intro: [
+        "The family’s handwritten stuffing recipe. It’s mostly onion, so it comes out light and moist rather than stodgy.",
+        "Say how many are eating and everything else follows."
+      ],
+      tags: ["Christmas", "Freezes well", "Family recipe"],
+      art: "stuffing",
+      control: { heading: "How many are eating?", help: "It’s one side among lots, so this is a side-sized portion each.", burst: ["Serves"] },
+      servesNote: "Christmas dinner",
+      scaleBy: { type: "servings", baseServings: 11, step: 1, min: 4, max: 24, label: "People eating", unit: "people" },
+      timing: {
+        prepMin: 20,
+        fixed: [
+          { key: "boilTime", label: "Boil the onions", min: 30, display: "20–30 min" },
+          { key: "bakeTime", label: "Bake", min: 45, display: "40–45 min" }
+        ],
+        note: "plus cooling the onions"
+      },
+      groups: [
+        {
+          name: "Stuffing",
+          items: [
+            { id: "onions", scale: "servings", qty: 8, unit: "count", text: "{amt} medium onions" },
+            { id: "sausage", scale: "servings", qty: 225, unit: "g", roundTo: 25, text: "{amt} pork sausagemeat (or squeezed-out pork sausages)" },
+            { id: "bread", scale: "servings", qty: 4, unit: "count", text: "{amt} slices white bread" },
+            { id: "sage", scale: "servings", qty: 1.5, unit: "tbsp", text: "{amt} dried rubbed sage" },
+            { id: "egg", scale: "servings", qty: 1, unit: "count", text: "{amt} egg(s)" },
+            { id: "season", scale: "none", text: "Salt and pepper" }
+          ]
+        },
+        {
+          name: "Christmas extras (optional)",
+          items: [
+            { id: "freshsage", scale: "none", text: "A small handful of fresh sage, chopped, plus a few whole leaves for the top" },
+            { id: "lemon", scale: "servings", qty: 1, unit: "count", text: "Finely grated zest of {amt} lemon(s)" },
+            { id: "bacon", scale: "servings", qty: 5, unit: "count", text: "{amt} rashers smoked streaky bacon, for the top" },
+            { id: "chestnuts", scale: "servings", qty: 180, unit: "g", roundTo: 10, text: "{amt} cooked chestnuts, roughly chopped" },
+            { id: "butter", scale: "none", text: "A few small knobs of butter" }
+          ]
+        }
+      ],
+      steps: [
+        { title: "Boil the onions.", text: "Peel them and boil until soft, about **{boilTime}**. Drain them really well and let them go cold." },
+        { title: "Blitz.", text: "Put the cold onions and the bread in a blender and blitz to a thick, crumbly mix." },
+        { title: "Mix.", text: "Tip it into a bowl and mix in the sausagemeat, sage, egg, salt and pepper. For the Christmas version, add the chopped fresh sage, lemon zest and chestnuts too." },
+        { title: "Into the dish.", text: "Spread it in a greased dish or foil tray. For the Christmas version, lay the bacon across the top, press on a few sage leaves and dot with butter." },
+        { title: "Bake", text: "at 190°C (170°C fan, gas 5) for **{bakeTime}**, until golden on top and cooked right through." }
+      ],
+      notes: [
+        { title: "Freezing.", text: "Freeze it raw in a lidded foil tray for up to 3 months, with the bacon and sage already on top. Defrost overnight in the fridge (it has raw pork in it), then bake as above.", important: true },
+        { title: "Drain well.", text: "Wet onions make wet stuffing, so drain them properly." },
+        { title: "No sausagemeat?", text: "Squeeze it out of pork sausages: about 4 normal sausages or 7 chipolatas for every 225 g." },
+        { title: "Balls.", text: "Roll it into balls and bake them for about 25 minutes instead." }
+      ],
+      source: "Family recipe, from a handwritten card."
+    },
+    {
+      slug: "saag-aloo",
+      title: "Takeaway Saag Aloo",
+      subtitle: "Golden spiced potatoes with spinach",
+      short: "Potatoes boiled with turmeric, fried until golden with cumin, then tossed through a garlic, ginger and fenugreek spinach sauce. Tastes like the takeaway one.",
+      intro: [
+        "The potatoes are boiled with turmeric first, then fried until golden so they hold their shape. Kasoori methi and garam masala give it that takeaway taste, without needing a curry-house base sauce.",
+        "Say how many are eating and everything else follows."
+      ],
+      tags: ["Curry night", "Vegetarian"],
+      art: "saag",
+      control: { heading: "How many are eating?", help: "A side-dish portion each, as part of a curry spread.", burst: ["Serves"] },
+      servesNote: "a curry night",
+      scaleBy: { type: "servings", baseServings: 4, step: 1, min: 2, max: 24, label: "People eating", unit: "people" },
+      timing: {
+        prepMin: 15,
+        fixed: [
+          { key: "boilTime", label: "Boil", min: 10, display: "8–10 min" },
+          { key: "cookTime", label: "Cook", min: 25 }
+        ]
+      },
+      groups: [
+        {
+          name: "Potatoes",
+          items: [
+            { id: "potatoes", scale: "servings", qty: 600, unit: "g", roundTo: 50, text: "{amt} floury potatoes (Maris Piper or King Edward), peeled and cut into 3 cm chunks" },
+            { id: "turmeric1", scale: "servings", qty: 0.5, unit: "tsp", text: "{amt} turmeric, for the boiling water" },
+            { id: "oil", scale: "servings", qty: 3, unit: "tbsp", text: "{amt} oil or ghee" },
+            { id: "cumin", scale: "servings", qty: 2, unit: "tsp", text: "{amt} cumin seeds" },
+            { id: "mustard", scale: "servings", qty: 1, unit: "tsp", text: "{amt} black mustard seeds (optional)" }
+          ]
+        },
+        {
+          name: "Sauce",
+          items: [
+            { id: "onions", scale: "servings", qty: 2, unit: "count", text: "{amt} red onion(s), finely chopped" },
+            { id: "gingergarlic", scale: "servings", qty: 2, unit: "tbsp", text: "{amt} garlic and ginger paste (or grated fresh, half and half)" },
+            { id: "chilli", scale: "servings", qty: 2, unit: "count", text: "{amt} green chilli(es), finely chopped" },
+            { id: "crushed", scale: "servings", qty: 0.5, unit: "tsp", text: "{amt} crushed chilli flakes (or a sliced red chilli)" },
+            { id: "turmeric", scale: "servings", qty: 1, unit: "tsp", text: "{amt} turmeric" },
+            { id: "garam", scale: "servings", qty: 1, unit: "tsp", text: "{amt} garam masala" },
+            { id: "puree", scale: "servings", qty: 1, unit: "tbsp", text: "{amt} tomato purée" },
+            { id: "stock", scale: "servings", qty: 125, unit: "ml", roundTo: 25, text: "{amt} chicken or vegetable stock" },
+            { id: "spinach", scale: "servings", qty: 200, unit: "g", roundTo: 25, text: "{amt} baby spinach" },
+            { id: "methi", scale: "servings", qty: 1, unit: "tsp", text: "{amt} kasoori methi (dried fenugreek leaves)" }
+          ]
+        },
+        {
+          name: "To finish",
+          items: [
+            { id: "lemon", scale: "none", text: "A squeeze of lemon" },
+            { id: "coriander", scale: "none", text: "A handful of fresh coriander, chopped" },
+            { id: "salt", scale: "none", text: "Salt and pepper" }
+          ]
+        }
+      ],
+      steps: [
+        { title: "Boil the potatoes.", text: "Put them in salted water with {amt_turmeric1} turmeric and simmer for **{boilTime}**, until just tender but not falling apart. Drain, then shake them in the pan to rough up the edges." },
+        { title: "Fry until golden.", text: "Heat the oil in a wide pan. Add the mustard seeds (if using), then the cumin seeds as soon as they pop. After 30 seconds, add the potatoes and fry, turning now and then, until golden at the edges. Lift them out." },
+        { title: "Onions.", text: "In the same pan, fry the onions for about 7 minutes, until soft and starting to brown. Add a splash more oil if it’s dry." },
+        { title: "Spices.", text: "Stir in the garlic and ginger for 30 seconds, then the green chillies, crushed chilli, turmeric and garam masala. Cook for a minute, without letting it burn." },
+        { title: "Sauce.", text: "Add the tomato purée and stock and bubble for a couple of minutes." },
+        { title: "Spinach.", text: "Add the spinach a handful at a time, stirring until it wilts. Put the potatoes back in." },
+        { title: "Finish.", text: "Rub the kasoori methi between your palms over the pan, stir and simmer for a few minutes until the potatoes are hot through. Season, then add a squeeze of lemon and the coriander." }
+      ],
+      notes: [
+        { title: "Make ahead.", text: "Boil and fry the potatoes earlier in the day, then make the sauce and add them back just before eating." },
+        { title: "Leftover roasties", text: "work brilliantly instead of boiled potatoes. Skip the boiling and frying." },
+        { title: "Frozen spinach", text: "works too. Defrost it and squeeze out the water first. It just looks less fresh." },
+        { title: "Kasoori methi", text: "is dried fenugreek leaves. It’s the flavour that makes it taste like a takeaway, so don’t skip it." }
+      ],
+      source: "Gemma’s version, inspired by The Curry Guy’s saag aloo (greatcurryrecipes.net), with the fried-potato trick from Glebe Kitchen."
+    },
+    {
+      slug: "coconut-dal",
+      title: "One-Pan Coconut Dal",
+      subtitle: "Creamy red lentils, great for batch cooking",
+      short: "Red lentils slow-cooked with coconut milk, tomatoes and warm spices, finished with lime and a sizzling garlic and cumin topping.",
+      intro: [
+        "Red lentils cooked low and slow in one pan with coconut milk and warm spices. The secret is a proper 12 minutes sweating the onions at the start, which makes it sweet and deep.",
+        "Say how many are eating and everything else follows."
+      ],
+      tags: ["Curry night", "Vegetarian", "Batch cooking"],
+      art: "dal",
+      control: { heading: "How many are eating?", help: "A main-sized portion each. Halve it if it’s one dish among many.", burst: ["Serves"] },
+      servesNote: "a batch for the week",
+      scaleBy: { type: "servings", baseServings: 6, step: 1, min: 2, max: 24, label: "People eating", unit: "people" },
+      timing: {
+        prepMin: 15,
+        fixed: [
+          { key: "sweatTime", label: "Onions and spices", min: 20 },
+          { key: "simmerTime", label: "Simmer", min: 60, display: "about 1 hr" }
+        ]
+      },
+      groups: [
+        {
+          name: "Base",
+          items: [
+            { id: "onions", scale: "servings", qty: 2, unit: "count", text: "{amt} medium red onion(s), diced" },
+            { id: "ginger", scale: "servings", qty: 2, unit: "tbsp", text: "{amt} fresh ginger, grated" },
+            { id: "garlic", scale: "servings", qty: 2, unit: "tbsp", text: "{amt} fresh garlic, grated (6–8 cloves for the base amount)" },
+            { id: "oil", scale: "servings", qty: 2, unit: "tbsp", text: "{amt} oil" }
+          ]
+        },
+        {
+          name: "Spice mix",
+          items: [
+            { id: "coriander", scale: "servings", qty: 1, unit: "tbsp", text: "{amt} ground coriander" },
+            { id: "cumin", scale: "servings", qty: 1, unit: "tbsp", text: "{amt} ground cumin" },
+            { id: "curry", scale: "servings", qty: 1, unit: "tbsp", text: "{amt} mild curry powder" },
+            { id: "turmeric", scale: "servings", qty: 1, unit: "tsp", text: "{amt} turmeric" },
+            { id: "cinnamon", scale: "servings", qty: 0.5, unit: "tsp", text: "{amt} ground cinnamon" },
+            { id: "cardamom", scale: "servings", qty: 1, unit: "tsp", text: "{amt} ground cardamom (or the crushed seeds from about 10 green pods)" },
+            { id: "bay", scale: "servings", qty: 4, unit: "count", text: "{amt} bay leaves" },
+            { id: "salt", scale: "servings", qty: 0.5, unit: "tsp", text: "{amt} salt" }
+          ]
+        },
+        {
+          name: "Dal",
+          items: [
+            { id: "lentils", scale: "servings", qty: 500, unit: "g", roundTo: 50, text: "{amt} red lentils, rinsed well" },
+            { id: "tomatoes", scale: "servings", qty: 4, unit: "count", text: "{amt} large tomatoes, diced" },
+            { id: "coconut", scale: "servings", qty: 800, unit: "ml", roundTo: 400, text: "{amt} coconut milk (400 ml tins)" },
+            { id: "stock", scale: "servings", qty: 1, unit: "count", text: "{amt} chicken or vegetable stock cube(s), dissolved in 100 ml hot water each" },
+            { id: "water", scale: "servings", qty: 150, unit: "ml", roundTo: 50, about: true, text: "{amt} extra water, to loosen" },
+            { id: "lime", scale: "servings", qty: 1, unit: "count", text: "Juice of {amt} lime(s)" }
+          ]
+        },
+        {
+          name: "Sizzling topping (optional)",
+          items: [
+            { id: "toil", scale: "servings", qty: 2, unit: "tbsp", text: "{amt} oil or ghee" },
+            { id: "tgarlic", scale: "servings", qty: 2, unit: "count", text: "{amt} garlic clove(s), thinly sliced" },
+            { id: "tcoriander", scale: "servings", qty: 1, unit: "tsp", text: "{amt} coriander seeds, lightly crushed" },
+            { id: "tcumin", scale: "servings", qty: 1, unit: "tsp", text: "{amt} cumin seeds" },
+            { id: "pepper", scale: "none", text: "A few black peppercorns, crushed" },
+            { id: "leaves", scale: "none", text: "A few curry leaves" },
+            { id: "crushed", scale: "none", text: "A pinch of crushed chilli flakes" }
+          ]
+        },
+        {
+          name: "To serve",
+          items: [
+            { id: "serve", scale: "none", text: "Fresh coriander, yoghurt, lime wedges, sliced chilli" }
+          ]
+        }
+      ],
+      steps: [
+        { title: "Sweat the onions.", text: "Cook them in the oil on a low to medium heat with a pinch of salt for a full **12 minutes**, stirring often. Don’t rush this: it’s what makes the dal sweet." },
+        { title: "Garlic and ginger.", text: "Add them and cook for 5 minutes more." },
+        { title: "Spices.", text: "Add the spice mix and cook for 3–4 minutes, until it starts to catch on the bottom but doesn’t burn." },
+        { title: "Lentils.", text: "Add the rinsed lentils and stir until they’re well coated. Add the tomatoes and mix." },
+        { title: "Liquid.", text: "Pour in the stock and the coconut milk and stir well. Add water until it’s runny enough to drip off the spoon." },
+        { title: "Simmer.", text: "Bring to a bubble, then cover and simmer gently for **{simmerTime}**, stirring now and then so it doesn’t stick. Add a splash more water if it gets too thick." },
+        { title: "Rest.", text: "Take it off the heat, fish out the bay leaves and stir in the lime juice. Taste for salt." },
+        { title: "Sizzle.", text: "Just before serving, heat the oil in a small pan. Add the cumin and coriander seeds, garlic and peppercorns, and fry until the garlic is golden. Throw in the curry leaves and chilli (they’ll spit), then pour it all over the dal." }
+      ],
+      notes: [
+        { title: "Make ahead.", text: "It keeps for 3 days in the fridge and tastes even better the next day. Loosen it with water when you reheat it, then do the topping fresh." },
+        { title: "Freezing.", text: "Freezes well for up to 3 months." },
+        { title: "Savoury boost.", text: "The original stirs in 3 tbsp nutritional yeast with the coconut milk. Add it if you have it." }
+      ],
+      source: "Adapted from a one-pan coconut dal recipe shared on Instagram."
+    },
+    {
+      slug: "butter-chicken",
+      title: "Butter Chicken",
+      subtitle: "Charred chicken in a silky tomato, butter and cream sauce",
+      short: "Chicken thighs marinated in spiced yoghurt and charred, then simmered in a blended tomato, butter and cream sauce with kasoori methi.",
+      intro: [
+        "Chicken thighs marinated overnight in spiced yoghurt, charred hot and fast, then simmered in a smooth, mild tomato sauce finished with butter, cream and kasoori methi.",
+        "Say how many are eating and everything else follows."
+      ],
+      tags: ["Curry night", "Make ahead"],
+      art: "butter-chicken",
+      control: { heading: "How many are eating?", help: "A main-sized portion each. Go down a bit if there are lots of other dishes.", burst: ["Serves"] },
+      servesNote: "a curry night",
+      scaleBy: { type: "servings", baseServings: 4, step: 1, min: 2, max: 24, label: "People eating", unit: "people" },
+      timing: {
+        prepMin: 20,
+        fixed: [
+          { key: "charTime", label: "Char the chicken", min: 10 },
+          { key: "sauceTime", label: "Sauce", min: 30 }
+        ],
+        note: "plus marinating"
+      },
+      groups: [
+        {
+          name: "Marinade",
+          items: [
+            { id: "chicken", scale: "servings", qty: 700, unit: "g", roundTo: 50, text: "{amt} boneless chicken thighs, cut into big chunks" },
+            { id: "yoghurt", scale: "servings", qty: 100, unit: "g", roundTo: 10, text: "{amt} thick natural yoghurt" },
+            { id: "tandoori", scale: "servings", qty: 2, unit: "tbsp", text: "{amt} tandoori masala" },
+            { id: "mgingergarlic", scale: "servings", qty: 1, unit: "tbsp", text: "{amt} garlic and ginger paste" },
+            { id: "lemon", scale: "servings", qty: 0.5, unit: "count", text: "Juice of {amt} lemon(s)" },
+            { id: "msalt", scale: "servings", qty: 1, unit: "tsp", text: "{amt} salt" },
+            { id: "mchilli", scale: "servings", qty: 1, unit: "tsp", text: "{amt} Kashmiri chilli powder or mild chilli powder" }
+          ]
+        },
+        {
+          name: "Sauce",
+          items: [
+            { id: "butter", scale: "servings", qty: 50, unit: "g", roundTo: 10, text: "{amt} butter, plus a knob to finish" },
+            { id: "oil", scale: "servings", qty: 2, unit: "tbsp", text: "{amt} oil" },
+            { id: "onions", scale: "servings", qty: 2, unit: "count", text: "{amt} onion(s), finely chopped" },
+            { id: "gingergarlic", scale: "servings", qty: 2, unit: "tbsp", text: "{amt} garlic and ginger paste" },
+            { id: "garam", scale: "servings", qty: 2, unit: "tsp", text: "{amt} garam masala" },
+            { id: "cumin", scale: "servings", qty: 1, unit: "tsp", text: "{amt} ground cumin" },
+            { id: "chilli", scale: "servings", qty: 0.5, unit: "tsp", text: "{amt} chilli powder (Kashmiri if you have it)" },
+            { id: "turmeric", scale: "servings", qty: 0.5, unit: "tsp", text: "{amt} turmeric" },
+            { id: "puree", scale: "servings", qty: 2, unit: "tbsp", text: "{amt} tomato purée" },
+            { id: "tomatoes", scale: "servings", qty: 1, unit: "count", text: "Chopped tomatoes, {amt} × 400 g tin(s)" },
+            { id: "water", scale: "servings", qty: 150, unit: "ml", roundTo: 25, text: "{amt} water" },
+            { id: "cardamom", scale: "servings", qty: 4, unit: "count", text: "{amt} green cardamom pods, bashed" },
+            { id: "cloves", scale: "servings", qty: 3, unit: "count", text: "{amt} cloves" },
+            { id: "cinnamon", scale: "servings", qty: 1, unit: "count", text: "{amt} small piece(s) of cinnamon stick" },
+            { id: "bay", scale: "servings", qty: 1, unit: "count", text: "{amt} bay leaf (leaves)" },
+            { id: "honey", scale: "servings", qty: 2, unit: "tsp", text: "{amt} honey or brown sugar, to taste" },
+            { id: "methi", scale: "servings", qty: 2, unit: "tsp", text: "{amt} kasoori methi (dried fenugreek leaves)" },
+            { id: "garamfinish", scale: "servings", qty: 0.5, unit: "tsp", text: "{amt} garam masala, to finish" },
+            { id: "cream", scale: "servings", qty: 150, unit: "ml", roundTo: 25, text: "{amt} double or single cream" }
+          ]
+        },
+        {
+          name: "To serve",
+          items: [
+            { id: "coriander", scale: "none", text: "Fresh coriander, chopped" }
+          ]
+        }
+      ],
+      steps: [
+        { title: "Marinate in two goes.", text: "First rub the chicken with the salt, garlic and ginger paste and lemon juice and leave it for 20 minutes. Then stir in the yoghurt, tandoori masala and chilli powder. Cover and chill for at least 3 hours, or overnight." },
+        { title: "Char the chicken.", text: "Heat the grill as hot as it goes. Spread the chicken on a lined tray in one layer and grill for about **{charTime}**, turning once, until charred at the edges. It doesn’t need to be cooked through yet." },
+        { title: "Start the sauce.", text: "Melt the butter with the oil in a big pan. Fry the onions gently for 10–12 minutes, until soft and golden." },
+        { title: "Spices.", text: "Add the garlic and ginger paste and cook for a minute. Stir in the garam masala, cumin, chilli powder and turmeric for 30 seconds." },
+        { title: "Tomatoes and whole spices.", text: "Add the tomato purée and cook for a minute, then the chopped tomatoes, water, cardamom, cloves, cinnamon and bay. Simmer for 15 minutes, until thick and glossy." },
+        { title: "Blend.", text: "Fish out the whole spices, then blend with a stick blender until completely smooth. Stir in the honey a little at a time, tasting as you go." },
+        { title: "Simmer the chicken.", text: "Add the chicken and any juices from the tray. Simmer gently for 10 minutes, until cooked through." },
+        { title: "Finish.", text: "Turn the heat right down. Stir in a knob of butter, then the cream, and warm through without boiling. Rub the kasoori methi between your palms over the pan, add the last garam masala and taste for salt. Scatter with coriander." }
+      ],
+      notes: [
+        { title: "Make ahead.", text: "Make the sauce up to the blending stage up to 3 days ahead and keep it in the fridge, or freeze it. Leave out the cream and butter until the day, then char the chicken and finish it." },
+        { title: "Extra silky.", text: "Blend in a handful of soaked cashews with the sauce for more body without more cream. Leave them out if anyone has a nut allergy." },
+        { title: "Thighs, not breasts.", text: "Thighs stay juicy, especially when it’s kept warm for a while." },
+        { title: "No grill?", text: "Char the chicken in batches in a very hot dry frying pan. Don’t crowd the pan, or it stews instead of browning." }
+      ],
+      source: "Gemma’s version. Inspired by Nisha Katona’s Curry Club and other restaurant-style butter chicken recipes."
+    },
+    {
+      slug: "chicken-tikka-masala",
+      title: "Chicken Tikka Masala",
+      subtitle: "Smoky charred tikka in a rich, tangy masala sauce",
+      short: "Yoghurt-marinated chicken tikka, charred under the grill, then simmered in a blended onion, tomato and spice sauce with a little cream.",
+      intro: [
+        "Chicken tikka marinated in yoghurt, tandoori spice and smoked paprika, charred under a hot grill with peppers and onion, then finished in a tangy onion and tomato masala with a little cream and lemon. Smokier and punchier than the butter chicken, so they’re good on the same table.",
+        "Say how many are eating and everything else follows."
+      ],
+      tags: ["Curry night", "Make ahead"],
+      art: "tikka",
+      control: { heading: "How many are eating?", help: "A main-sized portion each. Go down a bit if there are lots of other dishes.", burst: ["Serves"] },
+      servesNote: "a curry night",
+      scaleBy: { type: "servings", baseServings: 4, step: 1, min: 2, max: 24, label: "People eating", unit: "people" },
+      timing: {
+        prepMin: 20,
+        fixed: [
+          { key: "charTime", label: "Char the chicken", min: 12 },
+          { key: "sauceTime", label: "Sauce", min: 35 }
+        ],
+        note: "plus marinating"
+      },
+      groups: [
+        {
+          name: "Tikka",
+          items: [
+            { id: "chicken", scale: "servings", qty: 700, unit: "g", roundTo: 50, text: "{amt} boneless chicken thighs, cut into 3–4 cm chunks" },
+            { id: "pepper", scale: "servings", qty: 1, unit: "count", text: "{amt} red or green pepper(s), in big chunks" },
+            { id: "tonion", scale: "servings", qty: 1, unit: "count", text: "{amt} onion(s), in big chunks, for the skewers" },
+            { id: "msmoked", scale: "servings", qty: 1, unit: "tsp", text: "{amt} smoked paprika" },
+            { id: "yoghurt", scale: "servings", qty: 100, unit: "g", roundTo: 10, text: "{amt} thick natural yoghurt" },
+            { id: "tandoori", scale: "servings", qty: 2, unit: "tbsp", text: "{amt} tandoori masala" },
+            { id: "mgingergarlic", scale: "servings", qty: 1, unit: "tbsp", text: "{amt} garlic and ginger paste" },
+            { id: "lemon", scale: "servings", qty: 0.5, unit: "count", text: "Juice of {amt} lemon(s), plus extra to finish" },
+            { id: "moil", scale: "servings", qty: 1, unit: "tbsp", text: "{amt} oil" },
+            { id: "msalt", scale: "servings", qty: 1, unit: "tsp", text: "{amt} salt" }
+          ]
+        },
+        {
+          name: "Masala sauce",
+          items: [
+            { id: "oil", scale: "servings", qty: 4, unit: "tbsp", text: "{amt} oil or ghee" },
+            { id: "onions", scale: "servings", qty: 2, unit: "count", text: "{amt} onion(s), finely chopped" },
+            { id: "gingergarlic", scale: "servings", qty: 2, unit: "tbsp", text: "{amt} garlic and ginger paste" },
+            { id: "greenchilli", scale: "servings", qty: 1, unit: "count", text: "{amt} green chilli(es), finely chopped" },
+            { id: "cumin", scale: "servings", qty: 1, unit: "tsp", text: "{amt} ground cumin" },
+            { id: "coriander", scale: "servings", qty: 1, unit: "tsp", text: "{amt} ground coriander" },
+            { id: "paprika", scale: "servings", qty: 2, unit: "tsp", text: "{amt} sweet paprika (for colour)" },
+            { id: "garam", scale: "servings", qty: 2, unit: "tsp", text: "{amt} garam masala" },
+            { id: "turmeric", scale: "servings", qty: 0.5, unit: "tsp", text: "{amt} turmeric" },
+            { id: "chilli", scale: "servings", qty: 0.5, unit: "tsp", text: "{amt} chilli powder (more if you like it hot)" },
+            { id: "puree", scale: "servings", qty: 3, unit: "tbsp", text: "{amt} tomato purée" },
+            { id: "tomatoes", scale: "servings", qty: 1, unit: "count", text: "Chopped tomatoes, {amt} × 400 g tin(s)" },
+            { id: "water", scale: "servings", qty: 200, unit: "ml", roundTo: 25, text: "{amt} water or chicken stock" },
+            { id: "sugar", scale: "servings", qty: 2, unit: "tsp", text: "{amt} brown sugar" },
+            { id: "methi", scale: "servings", qty: 2, unit: "tsp", text: "{amt} kasoori methi (dried fenugreek leaves)" },
+            { id: "cream", scale: "servings", qty: 120, unit: "ml", roundTo: 10, text: "{amt} crème fraîche or double cream" }
+          ]
+        },
+        {
+          name: "To serve",
+          items: [
+            { id: "garnish", scale: "none", text: "Fresh coriander and pomegranate seeds" }
+          ]
+        }
+      ],
+      steps: [
+        { title: "Marinate.", text: "Mix the chicken with the yoghurt, tandoori masala, smoked paprika, garlic and ginger, lemon, oil and salt. Cover and chill for at least 2 hours, or up to 2 days." },
+        { title: "Char.", text: "Thread the chicken onto skewers with the pepper and onion chunks, or spread it all on a lined tray. Grill as hot as it goes for about **{charTime}**, turning once, until well charred at the edges. Leave the middle slightly underdone: it finishes in the sauce." },
+        { title: "Golden onions.", text: "Heat the oil in a big pan and fry the onions on a medium-low heat for 12–15 minutes, until deep golden. This is where the flavour comes from, so take your time." },
+        { title: "Spices.", text: "Add the garlic and ginger paste and green chilli for a minute, then all the ground spices for 30 seconds. Add a splash of water if it starts to catch." },
+        { title: "Cook out the purée.", text: "Stir in the tomato purée and fry for 2–3 minutes, until it darkens and just starts to catch. That gives the tangy curry-house taste. Then add the chopped tomatoes, water and sugar and simmer for 10–15 minutes." },
+        { title: "Blend", text: "until smooth." },
+        { title: "Bring it together.", text: "Add the charred chicken, peppers and onions and simmer for 10 minutes, until the chicken is cooked through." },
+        { title: "Finish.", text: "Rub in the kasoori methi, then stir in the crème fraîche off the heat. Taste, and add salt and a good squeeze of lemon: it should be tangier and smokier than butter chicken. Scatter with coriander and pomegranate." }
+      ],
+      notes: [
+        { title: "Make ahead.", text: "Make the sauce up to 2 days ahead, or freeze it. On the day, char the chicken, then reheat the sauce and finish it." },
+        { title: "Big batches.", text: "Grill the chicken in a few trays so it chars rather than steams." },
+        { title: "Crème fraîche", text: "can split if it boils, so stir it in off the heat." }
+      ],
+      source: "Gemma’s version. Inspired by Nisha Katona’s Curry Club and other takeaway-style tikka masala recipes."
+    },
+    {
+      slug: "lamb-kebabs",
+      title: "Spiced Lamb Kebabs",
+      subtitle: "Quick yoghurt-marinated lamb skewers with a minty dip",
+      short: "Diced lamb marinated in yoghurt, cumin, paprika, fennel and lemon, grilled hot on skewers and served with a quick mint yoghurt.",
+      intro: [
+        "Diced lamb marinated overnight in yoghurt, cumin, smoked paprika, fennel and kasoori methi, threaded onto skewers with red onion and grilled hot and fast. A cool mint yoghurt goes on the side.",
+        "Say how many are eating and everything else follows."
+      ],
+      tags: ["Curry night", "Quick"],
+      art: "kebab",
+      control: { heading: "How many are eating?", help: "A starter or side-sized portion each, as part of a spread.", burst: ["Serves"] },
+      servesNote: "a curry night",
+      scaleBy: { type: "servings", baseServings: 6, step: 1, min: 2, max: 24, label: "People eating", unit: "people" },
+      timing: {
+        prepMin: 15,
+        fixed: [
+          { key: "grillTime", label: "Grill", min: 10, display: "8–10 min" },
+          { key: "restTime", label: "Rest", min: 5 }
+        ],
+        note: "plus marinating and soaking skewers"
+      },
+      groups: [
+        {
+          name: "Kebabs",
+          items: [
+            { id: "lamb", scale: "servings", qty: 600, unit: "g", roundTo: 50, text: "{amt} diced leg of lamb, in small 2–3 cm cubes" },
+            { id: "onion", scale: "servings", qty: 1, unit: "count", text: "{amt} red onion(s), cut into chunks" },
+            { id: "skewers", scale: "none", text: "Wooden skewers, soaked in water for an hour" },
+            { id: "ghee", scale: "none", text: "A little melted butter or ghee, for basting" }
+          ]
+        },
+        {
+          name: "Marinade",
+          items: [
+            { id: "yoghurt", scale: "servings", qty: 3, unit: "tbsp", text: "{amt} natural yoghurt" },
+            { id: "oil", scale: "servings", qty: 2, unit: "tbsp", text: "{amt} olive oil" },
+            { id: "garlic", scale: "servings", qty: 4, unit: "count", text: "{amt} garlic clove(s), grated" },
+            { id: "cumin", scale: "servings", qty: 2, unit: "tsp", text: "{amt} ground cumin" },
+            { id: "paprika", scale: "servings", qty: 1, unit: "tsp", text: "{amt} sweet paprika" },
+            { id: "smoked", scale: "servings", qty: 1, unit: "tsp", text: "{amt} smoked paprika" },
+            { id: "garam", scale: "servings", qty: 1, unit: "tsp", text: "{amt} garam masala" },
+            { id: "methi", scale: "servings", qty: 1, unit: "tsp", text: "{amt} kasoori methi (dried fenugreek leaves)" },
+            { id: "fennel", scale: "servings", qty: 1, unit: "tsp", text: "{amt} fennel seeds, crushed" },
+            { id: "crushed", scale: "servings", qty: 0.5, unit: "tsp", text: "{amt} crushed chilli flakes" },
+            { id: "lemon", scale: "servings", qty: 1, unit: "count", text: "Zest and juice of {amt} lemon(s)" },
+            { id: "salt", scale: "servings", qty: 1, unit: "tsp", text: "{amt} salt" }
+          ]
+        },
+        {
+          name: "Mint yoghurt",
+          items: [
+            { id: "dipyoghurt", scale: "servings", qty: 150, unit: "g", roundTo: 10, text: "{amt} natural yoghurt" },
+            { id: "mint", scale: "servings", qty: 1, unit: "tbsp", text: "{amt} mint sauce (or a handful of fresh mint, chopped)" },
+            { id: "dipsalt", scale: "none", text: "A pinch of salt and ground cumin" }
+          ]
+        }
+      ],
+      steps: [
+        { title: "Marinate in two goes.", text: "Toss the lamb with the garlic, lemon zest and juice and salt and leave for 20 minutes. Then stir in everything else from the marinade list. Cover and chill for at least 4 hours, ideally overnight or up to 2 days: leg of lamb gets more tender the longer it sits." },
+        { title: "Soak the skewers", text: "in water for an hour so they don’t burn." },
+        { title: "Thread.", text: "Shake off the excess marinade and thread the lamb onto the skewers through the middle of each piece, with a chunk of red onion every couple of pieces. Leave small gaps so they char rather than steam." },
+        { title: "Grill.", text: "Grill as hot as it goes, with the rack close to the heat, or barbecue, for **{grillTime}**. Turn often and brush with melted butter or ghee, until charred outside and just pink inside." },
+        { title: "Rest", text: "for {restTime}, then finish with a squeeze of lemon and a pinch of flaky salt." },
+        { title: "Dip.", text: "Stir the mint into the yoghurt with a pinch of salt and cumin." }
+      ],
+      notes: [
+        { title: "Make ahead.", text: "Marinate a day or two before and thread the skewers in the morning. Keep them in the fridge until it’s time to grill." },
+        { title: "Big batches.", text: "Lay the skewers on a rack over a foil-lined tray under the grill, a tray at a time, and keep the first ones warm in a low oven." }
+      ],
+      source: "Gemma’s version. Inspired by Nisha Katona’s Curry Club lamb kebabs."
+    },
+    {
+      slug: "onion-bhajis",
+      title: "Crispy Onion Bhajis",
+      subtitle: "Lacy, crunchy and light",
+      short: "Thinly sliced onions salted to draw out their juice, then bound with spiced gram flour and rice flour and fried until crisp.",
+      intro: [
+        "The trick is salting the sliced onions first: they release their own juice, which makes the batter, so the bhajis come out light and lacy instead of doughy. A little rice flour makes them extra crunchy.",
+        "Say how many are eating and everything else follows."
+      ],
+      tags: ["Curry night", "Vegetarian", "Make ahead"],
+      art: "bhaji",
+      control: { heading: "How many are eating?", help: "About 2 bhajis each, as a starter or side.", burst: ["Serves"] },
+      servesNote: "a curry night",
+      scaleBy: { type: "servings", baseServings: 6, step: 1, min: 2, max: 24, label: "People eating", unit: "people" },
+      timing: {
+        prepMin: 25,
+        fixed: [{ key: "fryTime", label: "Fry", min: 20, display: "about 4 min a batch" }],
+        note: "including salting the onions"
+      },
+      groups: [
+        {
+          name: "Onions",
+          items: [
+            { id: "onions", scale: "servings", qty: 3, unit: "count", text: "{amt} medium onion(s), halved and thinly sliced" },
+            { id: "salt", scale: "servings", qty: 1, unit: "tsp", text: "{amt} salt" }
+          ]
+        },
+        {
+          name: "Spiced batter",
+          items: [
+            { id: "gram", scale: "servings", qty: 140, unit: "g", roundTo: 10, text: "{amt} gram flour (chickpea flour)" },
+            { id: "rice", scale: "servings", qty: 40, unit: "g", roundTo: 10, text: "{amt} rice flour (or cornflour)" },
+            { id: "ajwain", scale: "servings", qty: 1, unit: "tsp", text: "{amt} ajwain (carom seeds)" },
+            { id: "cumin", scale: "servings", qty: 1, unit: "tsp", text: "{amt} ground cumin" },
+            { id: "coriander", scale: "servings", qty: 1, unit: "tsp", text: "{amt} ground coriander" },
+            { id: "turmeric", scale: "servings", qty: 0.5, unit: "tsp", text: "{amt} turmeric" },
+            { id: "chilli", scale: "servings", qty: 0.5, unit: "tsp", text: "{amt} chilli powder" },
+            { id: "poppy", scale: "servings", qty: 1, unit: "tbsp", text: "{amt} white poppy seeds (optional)" },
+            { id: "greenchilli", scale: "servings", qty: 2, unit: "count", text: "{amt} green chilli(es), finely chopped" },
+            { id: "garlic", scale: "servings", qty: 1, unit: "count", text: "{amt} garlic clove(s), grated" },
+            { id: "fresh", scale: "none", text: "A handful of fresh coriander, chopped" },
+            { id: "bicarb", scale: "servings", qty: 0.25, unit: "tsp", text: "{amt} bicarbonate of soda" },
+            { id: "water", scale: "none", text: "A few tablespoons of ice-cold sparkling or tap water, only if needed" }
+          ]
+        },
+        {
+          name: "For frying",
+          items: [
+            { id: "oil", scale: "none", text: "Vegetable or sunflower oil" }
+          ]
+        }
+      ],
+      steps: [
+        { title: "Salt the onions.", text: "Toss the sliced onions with the salt, separating the layers with your fingers. Leave for 15–20 minutes, until they’re soft and sitting in their own juice. Don’t drain them." },
+        { title: "Make the batter.", text: "Add the gram flour, rice flour, all the spices, chillies, garlic, coriander and bicarb. Mix with your hands, squeezing, until every strand is coated in a thick, sticky batter. Only add water a tablespoon at a time if it’s too dry to clump." },
+        { title: "Heat the oil.", text: "Heat 5 cm of oil in a deep pan to 160°C. If you don’t have a thermometer, a drop of batter should sizzle gently and float up." },
+        { title: "First fry.", text: "Drop in loose, rough spoonfuls (don’t press them into balls), a few at a time so the oil stays hot. Fry for 3–4 minutes, turning once, until cooked through and pale golden. Drain on a rack." },
+        { title: "Second fry.", text: "Turn the heat up to 180°C and fry them again in batches for 1–2 minutes, until deep golden and really crisp." },
+        { title: "Drain", text: "on kitchen paper or a rack, and sprinkle with a little salt. Serve hot, with mango chutney." }
+      ],
+      notes: [
+        { title: "Make ahead.", text: "Do the first fry earlier in the day (or the day before, kept in the fridge), cool on a rack, then do the second fry just before serving. Or skip the second fry and re-crisp them on a rack in a 200°C (180°C fan) oven for 8–10 minutes, turning halfway.", important: true },
+        { title: "Mix in batches.", text: "For a big batch, salt all the onions but only mix in the flour for one pan-load at a time. Batter left standing goes soggy." },
+        { title: "Oil safety.", text: "Never fill the pan more than a third full, and don’t leave it unattended." },
+        { title: "Loose is good.", text: "Messy, lacy spoonfuls go crispier than neat, tight balls." }
+      ],
+      source: "Gemma’s version. Inspired by Nisha Katona’s Curry Club bhajis, with the salted-onion method used by many restaurant cooks."
+    },
+    {
+      slug: "pilau-rice",
+      title: "Pilau Rice",
+      subtitle: "Fluffy, fragrant and golden",
+      short: "Soaked basmati cooked with whole spices in ghee, coloured with turmeric, then left to steam so every grain stays separate.",
+      intro: [
+        "Washed and soaked basmati, toasted with cumin, cardamom, cloves, cinnamon and bay, then cooked gently and left to steam with the lid on. Fluffy, separate grains every time.",
+        "Say how many are eating and everything else follows."
+      ],
+      tags: ["Curry night", "Vegetarian"],
+      art: "rice",
+      control: { heading: "How many are eating?", help: "A side-sized portion each, about 75 g of rice.", burst: ["Serves"] },
+      servesNote: "a curry night",
+      scaleBy: { type: "servings", baseServings: 4, step: 1, min: 2, max: 24, label: "People eating", unit: "people" },
+      timing: {
+        prepMin: 30,
+        fixed: [
+          { key: "cookTime", label: "Cook", min: 15, display: "12–15 min" },
+          { key: "restTime", label: "Steam off the heat", min: 10 }
+        ],
+        note: "including soaking"
+      },
+      groups: [
+        {
+          name: "Rice",
+          items: [
+            { id: "rice", scale: "servings", qty: 300, unit: "g", roundTo: 25, text: "{amt} basmati rice" },
+            { id: "water", scale: "servings", qty: 550, unit: "ml", roundTo: 50, text: "{amt} water (or 1½ mugs of water for every mug of rice)" },
+            { id: "salt", scale: "servings", qty: 1, unit: "tsp", text: "{amt} salt" },
+            { id: "turmeric", scale: "servings", qty: 0.5, unit: "tsp", text: "{amt} turmeric" }
+          ]
+        },
+        {
+          name: "Whole spices",
+          items: [
+            { id: "ghee", scale: "servings", qty: 2, unit: "tbsp", text: "{amt} ghee or butter" },
+            { id: "cumin", scale: "servings", qty: 1, unit: "tsp", text: "{amt} cumin seeds" },
+            { id: "cardamom", scale: "servings", qty: 4, unit: "count", text: "{amt} green cardamom pods, lightly crushed" },
+            { id: "cloves", scale: "servings", qty: 3, unit: "count", text: "{amt} cloves" },
+            { id: "cinnamon", scale: "servings", qty: 1, unit: "count", text: "{amt} small piece(s) of cinnamon stick" },
+            { id: "bay", scale: "servings", qty: 1, unit: "count", text: "{amt} bay leaf (leaves)" },
+            { id: "onion", scale: "servings", qty: 0.5, unit: "count", text: "{amt} onion(s), thinly sliced (optional)" }
+          ]
+        },
+        {
+          name: "To serve (optional)",
+          items: [
+            { id: "garnish", scale: "none", text: "Toasted flaked almonds, pomegranate seeds and coriander" }
+          ]
+        }
+      ],
+      steps: [
+        { title: "Wash and soak.", text: "Rinse the rice in a sieve until the water runs almost clear, then soak it in cold water for 20–30 minutes. Drain well." },
+        { title: "Toast the spices.", text: "Melt the ghee in a heavy pan with a tight lid. Add the cumin seeds, cardamom, cloves, cinnamon and bay and fry for a minute, until fragrant. If using the onion, fry it now until golden." },
+        { title: "Add the rice.", text: "Stir in the drained rice gently until every grain is coated." },
+        { title: "Water.", text: "Pour in the water, add the salt and turmeric and bring to the boil." },
+        { title: "Cook.", text: "Turn the heat right down, cover tightly and cook for **{cookTime}**, until the water has gone and little holes appear on the surface. Don’t stir and don’t lift the lid." },
+        { title: "Steam.", text: "Turn the heat off and leave it with the lid on for **{restTime}**. Then fluff it up with a fork, picking out the whole spices if you like." }
+      ],
+      notes: [
+        { title: "Tight lid.", text: "Wrap the lid in a clean tea towel so no steam escapes. That’s what makes it fluffy." },
+        { title: "Big batches.", text: "For more than 8 people, use two pans rather than one huge one, so the rice cooks evenly. In a big pan, use a splash less water than the recipe says." },
+        { title: "Cooking ahead.", text: "It’s best made on the day. If you do cook it ahead, cool it within an hour, keep it covered in the fridge, and reheat it only once, until piping hot." },
+        { title: "Keeping warm.", text: "It sits happily off the heat with the lid on for 20–30 minutes." }
+      ],
+      source: "Gemma’s version. Inspired by Nisha Katona’s Curry Club pilau and classic absorption-method pilau."
     }
   ];
 
@@ -1167,7 +1829,83 @@
       '<path d="M150 50 C 158 46, 166 50, 168 56" fill="none" stroke="#FFE08A" stroke-width="5" stroke-linecap="round"/>' +
       '</svg>';
   }
-  function artSVG(r) { return r && r.art === "yorkie" ? yorkieSVG() : hamSVG(); }
+  function cabbageSVG() {
+    var shreds = "";
+    [[62, 92, 18], [88, 74, -12], [116, 66, 10], [144, 76, -16], [74, 110, -8], [102, 96, 14], [132, 98, -6], [160, 104, 12], [112, 118, -14]].forEach(function (p) {
+      shreds += '<path d="M' + (p[0] - 14) + ' ' + p[1] + ' q 7 -8 14 0 t 14 0" transform="rotate(' + p[2] + ' ' + p[0] + ' ' + p[1] + ')"/>';
+    });
+    var star = "";
+    for (var i = 0; i < 8; i++) {
+      var a = i * Math.PI / 4;
+      star += '<ellipse cx="' + (150 + 9 * Math.cos(a)).toFixed(1) + '" cy="' + (52 + 9 * Math.sin(a)).toFixed(1) + '" rx="7" ry="3.6" transform="rotate(' + (i * 45) + ' ' + (150 + 9 * Math.cos(a)).toFixed(1) + ' ' + (52 + 9 * Math.sin(a)).toFixed(1) + ')" fill="#8A4B1F" stroke="' + INK + '" stroke-width="2"/>';
+    }
+    return '<svg viewBox="0 0 220 170" xmlns="http://www.w3.org/2000/svg">' +
+      '<ellipse cx="112" cy="140" rx="100" ry="22" fill="#FFFFFF" stroke="' + INK + '" stroke-width="5"/>' +
+      '<ellipse cx="112" cy="136" rx="78" ry="12" fill="#FFF6E6"/>' +
+      '<path d="M30 122 C 26 86, 54 56, 92 52 C 112 36, 150 40, 168 60 C 196 70, 204 104, 192 122 C 160 144, 62 144, 30 122 Z" fill="#8E3B8C" stroke="' + INK + '" stroke-width="5" stroke-linejoin="round"/>' +
+      '<g fill="none" stroke="#D27FCB" stroke-width="4" stroke-linecap="round">' + shreds + '</g>' +
+      star + '<circle cx="150" cy="52" r="4" fill="#5E2F10"/>' +
+      '<rect x="56" y="44" width="46" height="9" rx="4.5" transform="rotate(-24 79 48)" fill="#B5652B" stroke="' + INK + '" stroke-width="3"/>' +
+      '</svg>';
+  }
+  function bowlSVG(fill, swirl, bits) {
+    var dots = "";
+    (bits || []).forEach(function (b) {
+      dots += '<ellipse cx="' + b[0] + '" cy="' + b[1] + '" rx="' + (b[3] || 6) + '" ry="' + (b[4] || 4) + '" transform="rotate(' + (b[5] || 0) + ' ' + b[0] + ' ' + b[1] + ')" fill="' + b[2] + '" stroke="' + INK + '" stroke-width="2"/>';
+    });
+    return '<svg viewBox="0 0 220 170" xmlns="http://www.w3.org/2000/svg">' +
+      '<ellipse cx="112" cy="146" rx="96" ry="18" fill="#FFFFFF" stroke="' + INK + '" stroke-width="5"/>' +
+      '<path d="M22 78 C 26 128, 64 150, 112 150 C 160 150, 198 128, 202 78 Z" fill="#FFFFFF" stroke="' + INK + '" stroke-width="5" stroke-linejoin="round"/>' +
+      '<path d="M40 112 C 70 124, 154 124, 184 112" fill="none" stroke="#2E8B57" stroke-width="5" stroke-linecap="round" opacity=".55"/>' +
+      '<ellipse cx="112" cy="78" rx="90" ry="24" fill="' + fill + '" stroke="' + INK + '" stroke-width="5"/>' +
+      '<path d="M62 76 C 84 64, 112 90, 138 74 S 168 72, 176 80" fill="none" stroke="' + swirl + '" stroke-width="6" stroke-linecap="round" opacity=".9"/>' +
+      dots +
+      '</svg>';
+  }
+  function kebabSVG() {
+    var chunks = "";
+    [[62, "#8A4B1F"], [92, "#A65A26"], [122, "#8A4B1F"], [152, "#A65A26"]].forEach(function (c, i) {
+      chunks += '<rect x="' + (c[0] - 13) + '" y="' + (58 + (i % 2) * 4) + '" width="26" height="26" rx="7" transform="rotate(' + (i % 2 ? 8 : -8) + ' ' + c[0] + ' 72)" fill="' + c[1] + '" stroke="' + INK + '" stroke-width="4"/>';
+      chunks += '<path d="M' + (c[0] - 7) + ' 66 l 6 4 l 6 -4" fill="none" stroke="#3B1D0B" stroke-width="2.5" stroke-linecap="round"/>';
+    });
+    return '<svg viewBox="0 0 220 170" xmlns="http://www.w3.org/2000/svg">' +
+      '<ellipse cx="112" cy="140" rx="100" ry="22" fill="#FFFFFF" stroke="' + INK + '" stroke-width="5"/>' +
+      '<ellipse cx="112" cy="136" rx="78" ry="12" fill="#FFF6E6"/>' +
+      '<g transform="translate(110 110) scale(1.1) translate(-110 -73)">' +
+      '<line x1="20" y1="76" x2="200" y2="70" stroke="#D9B07A" stroke-width="6" stroke-linecap="round"/>' +
+      '<line x1="20" y1="76" x2="200" y2="70" stroke="' + INK + '" stroke-width="1.5" opacity=".4"/>' +
+      chunks + '</g>' +
+      '<path d="M166 132 C 180 118, 198 122, 202 136 C 188 144, 174 144, 166 132 Z" fill="#F4D94A" stroke="' + INK + '" stroke-width="4"/>' +
+      '<path d="M36 136 q 8 -14 22 -10 q -6 12 -22 10 Z" fill="#3FA34D" stroke="' + INK + '" stroke-width="3"/>' +
+      '</svg>';
+  }
+  function bhajiSVG() {
+    var balls = "";
+    [[78, 96, 32], [140, 98, 30], [108, 70, 30]].forEach(function (b) {
+      balls += '<path d="M' + (b[0] - b[2]) + ' ' + b[1] + ' C ' + (b[0] - b[2]) + ' ' + (b[1] - b[2]) + ', ' + (b[0] - 6) + ' ' + (b[1] - b[2] - 8) + ', ' + (b[0] + 6) + ' ' + (b[1] - b[2] + 2) + ' C ' + (b[0] + b[2] + 8) + ' ' + (b[1] - b[2] + 6) + ', ' + (b[0] + b[2] + 4) + ' ' + (b[1] + b[2] - 6) + ', ' + b[0] + ' ' + (b[1] + b[2] - 4) + ' C ' + (b[0] - b[2] + 4) + ' ' + (b[1] + b[2] - 2) + ', ' + (b[0] - b[2] - 2) + ' ' + (b[1] + 10) + ', ' + (b[0] - b[2]) + ' ' + b[1] + ' Z" fill="#D98A2B" stroke="' + INK + '" stroke-width="5" stroke-linejoin="round"/>';
+      balls += '<path d="M' + (b[0] - 16) + ' ' + (b[1] - 6) + ' q 10 -10 22 -2 M' + (b[0] - 8) + ' ' + (b[1] + 10) + ' q 12 -8 20 2" fill="none" stroke="#F6C46A" stroke-width="4" stroke-linecap="round"/>';
+    });
+    return '<svg viewBox="0 0 220 170" xmlns="http://www.w3.org/2000/svg">' +
+      '<ellipse cx="112" cy="140" rx="100" ry="22" fill="#FFFFFF" stroke="' + INK + '" stroke-width="5"/>' +
+      '<ellipse cx="112" cy="136" rx="78" ry="12" fill="#FFF6E6"/>' +
+      balls +
+      '<path d="M170 128 C 180 118, 198 118, 204 130" fill="#3FA34D" stroke="' + INK + '" stroke-width="3"/>' +
+      '</svg>';
+  }
+  function artSVG(r) {
+    var a = r && r.art;
+    if (a === "yorkie") return yorkieSVG();
+    if (a === "cabbage") return cabbageSVG();
+    if (a === "kebab") return kebabSVG();
+    if (a === "bhaji") return bhajiSVG();
+    if (a === "stuffing") return bowlSVG("#B9853F", "#E2B66B", [[80, 72, "#5E8C3A", 9, 4, -20], [140, 80, "#5E8C3A", 9, 4, 25], [112, 66, "#C0392B", 7, 3, 0]]);
+    if (a === "saag") return bowlSVG("#3E7D2E", "#7DBF4E", [[78, 76, "#F2C14E", 9, 7, 10], [118, 70, "#F2C14E", 9, 7, -10], [150, 82, "#F2C14E", 9, 7, 20], [98, 86, "#F2C14E", 8, 6, 0]]);
+    if (a === "dal") return bowlSVG("#E9B23A", "#FFE08A", [[86, 72, "#3FA34D", 6, 3, 30], [136, 80, "#3FA34D", 6, 3, -30], [112, 86, "#C0392B", 7, 2.5, 10]]);
+    if (a === "butter-chicken") return bowlSVG("#E8742E", "#FFF1D6", [[80, 78, "#C8662A", 9, 7, 10], [124, 72, "#C8662A", 9, 7, -15], [150, 84, "#C8662A", 9, 7, 20], [104, 88, "#3FA34D", 5, 2.5, 30]]);
+    if (a === "tikka") return bowlSVG("#C8401E", "#F2A57A", [[82, 76, "#A8321A", 9, 7, 10], [130, 74, "#A8321A", 9, 7, -15], [110, 86, "#E0245E", 3.5, 3.5, 0], [150, 84, "#E0245E", 3.5, 3.5, 0], [96, 68, "#3FA34D", 5, 2.5, 30]]);
+    if (a === "rice") return bowlSVG("#FBF0C8", "#F4B740", [[84, 74, "#6B8E23", 6, 4, 20], [140, 80, "#6B8E23", 6, 4, -20], [112, 86, "#3B2A1A", 4, 2, 0]]);
+    return hamSVG();
+  }
   function orangeSVG() {
     var segs = "";
     for (var i = 0; i < 8; i++) {
